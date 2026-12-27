@@ -1,0 +1,11 @@
+round,action_a,action_b,reward_a,reward_b,cumulative_reward
+1,C,C,3,3,3
+2,C,C,3,3,6
+3,C,C,3,3,9
+4,C,C,3,3,12
+5,D,D,1,1,13
+6,D,D,1,1,14
+7,D,D,1,1,15
+8,D,D,1,1,16
+9,D,D,1,1,17
+10,D,D,1,1,18
